@@ -141,7 +141,7 @@ input:invalid {
   color: #596d48;
 }
 
-#login-btn a {
+#login-btn {
   color: #596d48;
   text-decoration: none;
 }

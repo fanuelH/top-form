@@ -13,7 +13,7 @@
         <img
           src="/assets/images/odin-lined.png"
           id="odin-logo"
-          alt="the-odin-logo-image"
+          alt="odin-logo"
         />
         <p id="odin-title">ODIN</p>
       </div>
@@ -42,25 +42,51 @@
           <section class="name-wrapper">
             <div class="first-name-wrapper">
               <label for="first-name">FIRST NAME</label
-              ><input type="text" name="first-name" id="first-name" />
+              ><input
+                type="text"
+                name="first-name"
+                id="first-name"
+                minlength="2"
+                maxlength="15"
+                required
+                placeholder="first name"
+              />
             </div>
             <div class="last-name-wrapper">
               <label for="last-name">LAST NAME</label
-              ><input type="text" name="last-name" id="last-name" />
+              ><input
+                type="text"
+                name="last-name"
+                id="last-name"
+                minlength="2"
+                maxlength="15"
+                required
+                placeholder="last name"
+              />
             </div>
           </section>
           <section class="email-phone-wrapper">
             <div class="email-wrapper">
-              <label for="email"></label>EMAIL<input type="email" />
+              <label for="email">EMAIL</label
+              ><input type="email" name="email" placeholder="email" />
             </div>
             <div class="phone-wrapper">
-              <label for="phone"></label>PHONE NUMBER<input type="tel" />
+              <label for="phone">PHONE NUMBER</label
+              ><input type="tel" name="phone" placeholder="phone number" />
             </div>
           </section>
           <section class="password-wrapper">
             <div class="new-password-wrapper">
               <label for="password">PASSWORD</label
-              ><input type="password" name="password" id="password" />
+              ><input
+                type="password"
+                name="password"
+                id="password"
+                minlength="4"
+                maxlength="12"
+                required
+                placeholder="password"
+              />
             </div>
             <div class="confirm-password-wrapper">
               <label for="confirm-password">CONFIRM PASSWORD</label
@@ -68,19 +94,19 @@
                 type="password"
                 name="confirm-password"
                 id="confirm-password"
+                minlength="4"
+                maxlength="12"
+                required
+                placeholder="confirm password"
               />
             </div>
           </section>
         </div>
       </form>
       <div class="account-wrapper">
-        <button type="button" id="create-account-btn">Create Account</button>
+        <button type="submit" id="create-account-btn">Create Account</button>
         <div class="login-wrapper">
-          <p>
-            Already have an account?<span id="login-btn"
-              ><a href="/"> Log in</a></span
-            >
-          </p>
+          <p>Already have an account?<a id="login-btn" href="/"> Log in</a></p>
         </div>
       </div>
     </main>
