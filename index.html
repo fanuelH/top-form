@@ -29,14 +29,12 @@
     </div>
     <main>
       <section class="notice-description">
-        <p>
-          This is not a real online service! You know you need something <br />
-          like this in your life to help you realize your deepest dreams. <br />
-          Sign up now to get started.
-        </p>
+        <p>This is not a real online service! You know you need something</p>
+        <p>like this in your life to help you realize your deepest dreams.</p>
+        <p>Sign up now to get started.</p>
         <p id="bottom-motto">You know you want to.</p>
       </section>
-      <form action="">
+      <form action="" method="post" id="signup-form">
         <div class="main-form-wrapper">
           <h3>Let's do this!</h3>
           <section class="name-wrapper">
@@ -104,7 +102,9 @@
         </div>
       </form>
       <div class="account-wrapper">
-        <button type="submit" id="create-account-btn">Create Account</button>
+        <button type="submit" id="create-account-btn" form="signup-form">
+          Create Account
+        </button>
         <div class="login-wrapper">
           <p>Already have an account?<a id="login-btn" href="/"> Log in</a></p>
         </div>
