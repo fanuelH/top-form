@@ -1,0 +1,142 @@
+:root {
+  --padding: 1.5em;
+}
+
+*,
+::before,
+::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+}
+
+.side-bar {
+  height: 100%;
+  background-image: url("/assets/images/halie-west-25xggax4bSA-unsplash.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  flex-basis: 40%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+.logo-title-wrapper {
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-top: 20%;
+}
+#odin-logo {
+  width: 100px;
+  height: 100px;
+}
+
+@font-face {
+  font-family: "Norse Bold";
+  src: url(/assets/fonts/Norse-Bold.otf);
+  font-weight: bold;
+  font-style: normal;
+}
+
+#odin-title {
+  font-family: "Norse Bold", sans-serif;
+  color: white;
+  font-size: 6em;
+}
+#image-copy-write {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+#image-copy-write,
+a {
+  color: white;
+}
+
+#bottom-motto {
+  margin-top: 1em;
+  margin-bottom: 1.5em;
+}
+main {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.notice-description {
+  background-color: rgb(245, 245, 245);
+  flex: 1;
+  padding-left: var(--padding);
+  padding-top: 2em;
+  font-size: 1.4em;
+}
+form {
+  flex: 1;
+  padding: var(--padding);
+}
+.account-wrapper {
+  background-color: rgb(245, 245, 245);
+  flex: 1;
+  padding: var(--padding);
+}
+
+h3 {
+  margin-bottom: 1em;
+}
+
+.name-wrapper,
+.email-phone-wrapper,
+.password-wrapper {
+  display: flex;
+  gap: 4em;
+  margin-bottom: 1em;
+}
+
+.first-name-wrapper,
+.last-name-wrapper,
+.email-wrapper,
+.phone-wrapper,
+.new-password-wrapper,
+.confirm-password-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  padding: 0.3em;
+  width: max(200px, 20vw);
+}
+input:focus {
+  outline-color: blue;
+}
+
+input:invalid {
+  outline-color: red;
+}
+
+#create-account-btn {
+  appearance: none;
+  background-color: #596d48;
+  color: white;
+  font-weight: 600;
+  box-shadow: none;
+  border: none;
+  border-radius: 5px;
+  padding: 1em 4em;
+  margin-left: 5px;
+  margin-bottom: 1.5em;
+}
+
+#login-btn a {
+  color: #596d48;
+  text-decoration: none;
+}
